@@ -72,67 +72,67 @@
     "max_leaf_nodes": 15,
     "min_samples_leaf": 1000
   },
-  "n_rows": 645919,
+  "n_rows": 645941,
   "n_series": 1434,
   "n_states": 24,
   "data_until": "2026-12-07",
   "last_retrain": {
     "holdout_from": "2026-10-19",
     "champion_mae": null,
-    "challenger_mae": 361.98649748897793
+    "challenger_mae": 363.1476438367901
   },
-  "retrained_at": "2026-12-12",
+  "retrained_at": "2026-12-13",
   "recent_check": {
-    "checked_at": "2026-12-12",
+    "checked_at": "2026-12-13",
     "weeks_from": "2026-10-19",
     "weeks": 6,
     "horizon_weeks": 2,
     "crops": {
       "Onion": {
         "shrink": 1.0,
-        "model_mae": 334.80015681254486,
-        "calibrated_mae": 334.80015681254486,
-        "naive_mae": 376.17388122605377,
-        "rows": 2610,
-        "rise_rate": 0.17049808429118773
+        "model_mae": 336.90700709270203,
+        "calibrated_mae": 336.90700709270203,
+        "naive_mae": 378.16071947952554,
+        "rows": 2613,
+        "rise_rate": 0.16991963260619977
       },
       "Tomato": {
         "shrink": 1.0,
-        "model_mae": 421.92431136365593,
-        "calibrated_mae": 421.92431136365593,
-        "naive_mae": 444.0475597574029,
-        "rows": 2803,
-        "rise_rate": 0.2978951123795933
+        "model_mae": 422.45023811281396,
+        "calibrated_mae": 422.45023811281396,
+        "naive_mae": 444.40455290345574,
+        "rows": 2807,
+        "rise_rate": 0.29711435696473104
       },
       "Potato": {
         "shrink": 0.0,
-        "model_mae": 90.1395979785245,
-        "calibrated_mae": 87.04397759103642,
-        "naive_mae": 87.04397759103642,
-        "rows": 357,
-        "rise_rate": 0.49859943977591037
+        "model_mae": 89.69625188009468,
+        "calibrated_mae": 86.67329608938547,
+        "naive_mae": 86.67329608938547,
+        "rows": 358,
+        "rise_rate": 0.4972067039106145
       }
     }
   },
   "last_run": {
-    "version": "2.1.22",
+    "version": "2.1.23",
     "data_until": "2026-12-07",
     "holdout_from": "2026-10-19",
-    "challenger_mae": 361.98649748897793,
+    "challenger_mae": 363.1476438367901,
     "metrics": {
-      "holdout_rows": 5770,
+      "holdout_rows": 5778,
       "holdout_weeks": 6,
-      "naive_mae": 391.2571646447142,
+      "naive_mae": 392.28220491519573,
       "crop_shrink": {
         "Onion": 1.0,
         "Tomato": 1.0,
         "Potato": 0.0
       },
-      "calibrated_mae": 361.7949660369271,
-      "calibrated_naive_mae": 391.2571646447142
+      "calibrated_mae": 362.9603440491345,
+      "calibrated_naive_mae": 392.28220491519573
     },
     "promoted": true,
-    "notes": "retrained in 214s",
-    "trained_at": "2026-12-12T08:53:03Z"
+    "notes": "retrained in 142s",
+    "trained_at": "2026-12-13T06:57:37Z"
   }
 }
